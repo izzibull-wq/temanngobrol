@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TemanNgobrol - Chat Bot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <div class="logo">
+      <span class="logo-icon">💬</span>
+      <div>
+        <h1>TemanNgobrol</h1>
+        <p><span class="dot"></span> <span id="statusText">Online - siap ngobrol</span></p>
+      </div>
+    </div>
+    <div class="header-btns">
+      <button id="darkModeBtn" class="btn-icon" title="Mode Gelap / Terang">🌙</button>
+      <button id="voiceModeBtn" class="btn-outline">🎙️ Mode Suara: OFF</button>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="row"><label>Persona:</label><div class="pills" id="personaPills">
+      <button class="pill active" data-persona="curhat">❤️ Teman Curhat</button>
+      <button class="pill" data-persona="seru">😂 Teman Seru</button>
+      <button class="pill" data-persona="belajar">📚 Teman Belajar</button>
+    </div></div>
+
+    <div class="row"><label>Bahasa:</label><div class="pills" id="langPills">
+      <button class="pill active" data-lang="id">🌐 Indonesia</button>
+      <button class="pill" data-lang="en">🌐 English</button>
+      <button class="pill" data-lang="zh">🌐 Mandarin</button>
+    </div></div>
+
+    <div id="voicePanel" class="voice-panel hidden">
+      <div class="voice-head"><strong>🔊 Pengaturan Suara</strong><button id="toggleVoicePanel" class="link-btn">Sembunyikan</button></div>
+      <div id="voiceBody">
+        <div class="row"><label>Suara Bot:</label><div class="pills">
+          <button class="pill active" data-voice="cewek">👩 Suara Cewek</button>
+          <button class="pill" data-voice="cowok">👨 Suara Cowok</button>
+        </div></div>
+        <div class="row"><label>Kecepatan:</label><div class="pills">
+          <button class="pill" data-rate="0.8">🐢 Lambat 0.8x</button>
+          <button class="pill active" data-rate="1">▶️ Normal 1x</button>
+          <button class="pill" data-rate="1.25">⚡ Cepat 1.25x</button>
+        </div></div>
+        <button id="testVoiceBtn" class="btn-primary small">🔊 Tes Suara</button>
+        <p class="hint">🎤 Tekan mikrofon, lalu bicara. Bot jawab pakai suara dan langsung mendengarkan lagi.</p>
+      </div>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <main id="chatBox" class="chat"></main>
+
+  <div class="composer">
+    <button id="micBtn" class="mic hidden" title="Bicara">🎤</button>
+    <input id="inputText" type="text" placeholder="Ketik pesan... / Type a message..." autocomplete="off">
+    <button id="sendBtn" class="btn-primary">✈️ Kirim</button>
+    <button id="clearBtn" class="btn-ghost" title="Hapus chat">🗑️</button>
+  </div>
+  <p class="footer">TemanNgobrol - Buka dengan Live Server di VS Code</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
